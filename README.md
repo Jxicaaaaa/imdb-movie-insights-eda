@@ -4,7 +4,7 @@
 An end-to-end data analysis project investigating factors that drive movie success. This project combines **Python** for data engineering/EDA and **Power BI** for interactive business intelligence.
 
 ## 📊 Dashboard Preview
-![Dashboard Screenshot](Dashboard_Screenshot.png)
+![Dashboard Screenshot](Dashboard_Preview.png)
 
 ## 🚀 Key Features
 * **Data Cleaning (Python):** Handled missing values via median imputation and performed genre "explosion" for granular analysis.
